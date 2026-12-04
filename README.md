@@ -9,6 +9,13 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE) ![Kiwi](https://img.shields.io/badge/Kiwi-형태소분석-8BC34A) ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD) ![SHAP](https://img.shields.io/badge/SHAP-TreeSHAP-FF0D57)
 
 <br/>
+## 🔄 분석 파이프라인
+
+<p align="center">
+  <img src="./assets/analysis_pipeline.png" alt="분석 파이프라인: 데이터 수집부터 결과 해석 및 적용까지 6단계" width="100%"/>
+</p>
+
+---
 
 ## 📝 요약 (Executive Summary)
 
